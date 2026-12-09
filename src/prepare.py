@@ -4,29 +4,36 @@ import pandas as pd
 
 from typing import NewType
 
-INPUT_DATASET_PATH = "./data/iris.csv"
-SPLITTED_DATASET_PATH = "./data/iris_stratified_kfolds.csv"
+from constants import FOLD_COLUMN_NAME, RANDOM_STATE, INPUT_DATASET_PATH, SPLITTED_DATASET_PATH, KFOLD_N_SPLITS, TARGET_COLUMN_NAME
 
-KFOLD_N_SPLITS = 5
-RANDOM_STATE = 42
+ValidatedDataFrame = NewType("ValidatedDataFrame", pd.DataFrame)
 
-if __name__ == "__main__":
-    df = pd.read_csv(INPUT_DATASET_PATH)
+def split_data(input_df: ValidatedDataFrame, target_column: str, n_splits: int) -> pd.DataFrame:
+    result = input_df.copy()
 
     # for tracking the fold of each row
-    df['fold'] = -1
+    result[FOLD_COLUMN_NAME] = -1
 
     # shuffle dataset
-    df = df.sample(frac=1).reset_index(drop=True)
+    result = result.sample(frac=1).reset_index(drop=True)
 
     skf = StratifiedKFold(
-        n_splits=KFOLD_N_SPLITS,
+        n_splits=n_splits,
         shuffle=True,
         random_state=RANDOM_STATE
     )
 
-    for fold, (train_index, test_index) in enumerate(skf.split(df, df['class'])):
-        df.loc[test_index, 'fold'] = fold
+    split_indexes = skf.split(result, result[target_column])
+
+    for fold_index, (train_index, test_index) in enumerate(split_indexes):
+        result.loc[test_index, FOLD_COLUMN_NAME] = fold_index
+
+    return result
+
+if __name__ == "__main__":
+    df = pd.read_csv(INPUT_DATASET_PATH)
+
+    df = split_data(df, TARGET_COLUMN_NAME, KFOLD_N_SPLITS)
 
     df.to_csv(SPLITTED_DATASET_PATH, index=False)
 
