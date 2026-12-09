@@ -2,11 +2,8 @@ from sklearn.model_selection import StratifiedKFold
 from sklearn.datasets import load_iris
 import pandas as pd
 
-from typing import NewType
-
 from constants import FOLD_COLUMN_NAME, RANDOM_STATE, INPUT_DATASET_PATH, SPLITTED_DATASET_PATH, KFOLD_N_SPLITS, TARGET_COLUMN_NAME
-
-ValidatedDataFrame = NewType("ValidatedDataFrame", pd.DataFrame)
+from shared_types import ValidatedDataFrame
 
 def split_data(input_df: ValidatedDataFrame, target_column: str, n_splits: int) -> pd.DataFrame:
     result = input_df.copy()

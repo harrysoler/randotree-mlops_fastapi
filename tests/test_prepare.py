@@ -3,14 +3,14 @@ import pytest
 import pandas as pd
 
 from constants import FOLD_COLUMN_NAME
-import prepare
+import preparation
 
 def test_split():
     input_df = pd.read_csv("./data/iris.csv")
     target_column = 'class'
     n_splits = 5
 
-    result = prepare.split_data(input_df, target_column, n_splits)
+    result = preparation.split_data(input_df, target_column, n_splits)
 
     # does the fold column exists?
     assert FOLD_COLUMN_NAME in result
