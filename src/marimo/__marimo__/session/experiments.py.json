@@ -1,0 +1,173 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.1",
+    "script_metadata_hash": null
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "4abde8c9cc3f78adb2e2cf31179f20c7",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "0cc2c7b55f27ed39cd502da3966273a9",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "b8c45711c2a908e2973d7cd2825eafd0",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='vblA-0' random-id='304bca04-b4c9-8f58-49f7-9129e6f64737'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;sepal length (cm)&#92;&quot;:5.1,&#92;&quot;sepal width (cm)&#92;&quot;:3.5,&#92;&quot;petal length (cm)&#92;&quot;:1.4,&#92;&quot;petal width (cm)&#92;&quot;:0.2,&#92;&quot;target&#92;&quot;:0},{&#92;&quot;sepal length (cm)&#92;&quot;:4.9,&#92;&quot;sepal width (cm)&#92;&quot;:3.0,&#92;&quot;petal length (cm)&#92;&quot;:1.4,&#92;&quot;petal width (cm)&#92;&quot;:0.2,&#92;&quot;target&#92;&quot;:0},{&#92;&quot;sepal length (cm)&#92;&quot;:4.7,&#92;&quot;sepal width (cm)&#92;&quot;:3.2,&#92;&quot;petal length (cm)&#92;&quot;:1.3,&#92;&quot;petal width (cm)&#92;&quot;:0.2,&#92;&quot;target&#92;&quot;:0},{&#92;&quot;sepal length (cm)&#92;&quot;:4.6,&#92;&quot;sepal width (cm)&#92;&quot;:3.1,&#92;&quot;petal length (cm)&#92;&quot;:1.5,&#92;&quot;petal width (cm)&#92;&quot;:0.2,&#92;&quot;target&#92;&quot;:0},{&#92;&quot;sepal length (cm)&#92;&quot;:5.0,&#92;&quot;sepal width (cm)&#92;&quot;:3.6,&#92;&quot;petal length (cm)&#92;&quot;:1.4,&#92;&quot;petal width (cm)&#92;&quot;:0.2,&#92;&quot;target&#92;&quot;:0},{&#92;&quot;sepal length (cm)&#92;&quot;:5.4,&#92;&quot;sepal width (cm)&#92;&quot;:3.9,&#92;&quot;petal length (cm)&#92;&quot;:1.7,&#92;&quot;petal width (cm)&#92;&quot;:0.4,&#92;&quot;target&#92;&quot;:0},{&#92;&quot;sepal length (cm)&#92;&quot;:4.6,&#92;&quot;sepal width (cm)&#92;&quot;:3.4,&#92;&quot;petal length (cm)&#92;&quot;:1.4,&#92;&quot;petal width (cm)&#92;&quot;:0.3,&#92;&quot;target&#92;&quot;:0},{&#92;&quot;sepal length (cm)&#92;&quot;:5.0,&#92;&quot;sepal width (cm)&#92;&quot;:3.4,&#92;&quot;petal length (cm)&#92;&quot;:1.5,&#92;&quot;petal width (cm)&#92;&quot;:0.2,&#92;&quot;target&#92;&quot;:0},{&#92;&quot;sepal length (cm)&#92;&quot;:4.4,&#92;&quot;sepal width (cm)&#92;&quot;:2.9,&#92;&quot;petal length (cm)&#92;&quot;:1.4,&#92;&quot;petal width (cm)&#92;&quot;:0.2,&#92;&quot;target&#92;&quot;:0},{&#92;&quot;sepal length (cm)&#92;&quot;:4.9,&#92;&quot;sepal width (cm)&#92;&quot;:3.1,&#92;&quot;petal length (cm)&#92;&quot;:1.5,&#92;&quot;petal width (cm)&#92;&quot;:0.1,&#92;&quot;target&#92;&quot;:0}&#93;&quot;' data-total-rows='150' data-total-columns='5' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;sepal length (cm)&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;sepal width (cm)&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;petal length (cm)&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;petal width (cm)&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;target&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "dffacf1c1c80ff794b339fe0bbb9f006",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">We are going to use <code>StratifiedKFold</code> to achieve the best training with the little data of the iris dataset.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "66484beefe1c42fce48bd90acab0f428",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">For historic purposes, I show the old way of finding the best parameters. Now I will only register the best run in MLFlow for using it in production (with FastAPI) but the others have no use for me.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "41e1d14f8abf61064fce6be32f1e4424",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-ui-element object-id='PKri-0' random-id='26e44ded-bff9-1809-c74f-4d2fa863c2f8'><marimo-table data-initial-value='&#91;&#93;' data-label='null' data-data='&quot;&#91;{&#92;&quot;max_depth&#92;&quot;:3.0,&#92;&quot;n_estimators&#92;&quot;:100,&#92;&quot;f1_macro&#92;&quot;:0.9597984861142755},{&#92;&quot;max_depth&#92;&quot;:3.0,&#92;&quot;n_estimators&#92;&quot;:200,&#92;&quot;f1_macro&#92;&quot;:0.9597984861142755},{&#92;&quot;max_depth&#92;&quot;:3.0,&#92;&quot;n_estimators&#92;&quot;:400,&#92;&quot;f1_macro&#92;&quot;:0.9597984861142755},{&#92;&quot;max_depth&#92;&quot;:5.0,&#92;&quot;n_estimators&#92;&quot;:100,&#92;&quot;f1_macro&#92;&quot;:0.9531151110098477},{&#92;&quot;max_depth&#92;&quot;:5.0,&#92;&quot;n_estimators&#92;&quot;:200,&#92;&quot;f1_macro&#92;&quot;:0.9597984861142755},{&#92;&quot;max_depth&#92;&quot;:5.0,&#92;&quot;n_estimators&#92;&quot;:400,&#92;&quot;f1_macro&#92;&quot;:0.9597984861142755},{&#92;&quot;max_depth&#92;&quot;:10.0,&#92;&quot;n_estimators&#92;&quot;:100,&#92;&quot;f1_macro&#92;&quot;:0.9464317359054201},{&#92;&quot;max_depth&#92;&quot;:10.0,&#92;&quot;n_estimators&#92;&quot;:200,&#92;&quot;f1_macro&#92;&quot;:0.9597984861142755},{&#92;&quot;max_depth&#92;&quot;:10.0,&#92;&quot;n_estimators&#92;&quot;:400,&#92;&quot;f1_macro&#92;&quot;:0.9597984861142755},{&#92;&quot;max_depth&#92;&quot;:NaN,&#92;&quot;n_estimators&#92;&quot;:100,&#92;&quot;f1_macro&#92;&quot;:0.9464317359054201}&#93;&quot;' data-total-rows='12' data-total-columns='3' data-max-columns='50' data-banner-text='&quot;&quot;' data-pagination='true' data-page-size='10' data-field-types='&#91;&#91;&quot;max_depth&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;,&#91;&quot;n_estimators&quot;,&#91;&quot;integer&quot;,&quot;int64&quot;&#93;&#93;,&#91;&quot;f1_macro&quot;,&#91;&quot;number&quot;,&quot;float64&quot;&#93;&#93;&#93;' data-show-filters='true' data-show-download='true' data-show-search='true' data-show-column-summaries='true' data-show-data-types='true' data-show-page-size-selector='true' data-show-column-explorer='true' data-show-chart-builder='true' data-row-headers='&#91;&#93;' data-hidden-columns='&#91;&#93;' data-has-stable-row-id='false' data-lazy='false' data-preload='false'></marimo-table></marimo-ui-element>"
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "best hyperparameters: {'max_depth': 3, 'n_estimators': 100, 'f1_macro': np.float64(0.9597984861142755)}\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "Xref",
+      "code_hash": "bee435c5ad3fd0cb2d87547aa64258af",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">This is a shorter way to find the best hyperparameters that I will use with MLFlow later.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "53bf93a8f7dd7be37cc52876e5fc95ab",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "best hyperparameters: {'max_depth': 3, 'n_estimators': 100}\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "7d6a58eda0f84529bfe950d20a157e23",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>&lt;Experiment: artifact_location=&#x27;/media/data/data_science_postgraduate/seminario_grado_II/activity_2_1_mlops_validation/mlruns/1&#x27;, creation_time=1796837957533, effective_trace_archival_retention=None, experiment_id=&#x27;1&#x27;, last_update_time=1796837957533, lifecycle_stage=&#x27;active&#x27;, name=&#x27;iris&#x27;, tags={}, trace_location=None, workspace=&#x27;default&#x27;&gt;</pre>"
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stderr",
+          "text": "2026/12/09 12:39:16 INFO mlflow.store.db.utils: Creating initial MLflow database tables...\n2026/12/09 12:39:16 INFO mlflow.store.db.utils: Updating database tables\n2026/12/09 12:39:17 INFO mlflow.tracking.fluent: Experiment with name 'iris' does not exist. Creating a new experiment.\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "RGSE",
+      "code_hash": "793ed8391122223bcd0f6f5f9b9dfde6",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stderr",
+          "text": "2026/12/09 12:49:52 WARNING mlflow.models.model: `artifact_path` is deprecated. Please use `name` instead.\n2026/12/09 12:49:52 INFO mlflow.utils.uv_utils: Detected uv project: found uv.lock and pyproject.toml in /media/data/data_science_postgraduate/seminario_grado_II/activity_2_1_mlops_validation\n2026/12/09 12:49:52 WARNING mlflow.sklearn: Saving scikit-learn models in the pickle or cloudpickle format requires exercising caution because these formats rely on Python's object serialization mechanism, which can execute arbitrary code during deserialization. The recommended safe alternative is the 'skops' format. For more information, see: https://scikit-learn.org/stable/model_persistence.html\n2026/12/09 12:49:52 INFO mlflow.utils.uv_utils: Detected uv project: found uv.lock and pyproject.toml in /media/data/data_science_postgraduate/seminario_grado_II/activity_2_1_mlops_validation\n2026/12/09 12:49:52 INFO mlflow.utils.environment: Detected uv project at /media/data/data_science_postgraduate/seminario_grado_II/activity_2_1_mlops_validation. Attempting to export requirements via 'uv export'.\n2026/12/09 12:49:52 INFO mlflow.utils.uv_utils: Exported 104 dependencies via uv\n2026/12/09 12:49:52 INFO mlflow.utils.environment: Successfully exported 104 requirements from uv project. Skipping package capture based inference.\n2026/12/09 12:49:52 WARNING mlflow.utils.environment: Failed to resolve installed pip version. ``pip`` will be added to conda.yaml environment spec without a version specifier.\n",
+          "mimetype": "text/plain"
+        },
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "f1_macro: 0.9483985488793673\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    }
+  ]
+}

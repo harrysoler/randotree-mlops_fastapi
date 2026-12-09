@@ -1,0 +1,5 @@
+How to optimize hyperparameters in RandomForestClassifier: medium.com/@prabowoyogawicaksana/hyperparameter-optimization-random-forest-classifier-550fd5ed8e14
+
+How to organize imports: https://www.youtube.com/watch?v=wurObU34Kes
+
+Cross Validation basics: https://www.youtube.com/watch?v=fSytzGwwBVw
