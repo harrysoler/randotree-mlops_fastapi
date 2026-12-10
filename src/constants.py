@@ -1,8 +1,9 @@
 FOLD_COLUMN_NAME = 'fold'
 RANDOM_STATE = 42
+RANDOM_FOREST_MAX_DEPTH = 3
+RANDOM_FOREST_N_ESTIMATORS = 100
 
 INPUT_DATASET_PATH = "./data/iris.csv"
-SPLITTED_DATASET_PATH = "./build/iris_stratified_kfolds.csv"
 
 KFOLD_N_SPLITS = 5
 

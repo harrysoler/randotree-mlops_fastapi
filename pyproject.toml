@@ -8,12 +8,15 @@ authors = [
 ]
 requires-python = ">=3.14"
 dependencies = [
+    "fastapi>=0.166.0",
     "marimo>=0.26.1",
     "mlflow>=3.18.0",
     "pandas>=3.1.2",
     "pydantic>=2.14.4",
     "returns>=0.30.0",
     "scikit-learn>=1.9.1",
+    "typer>=0.29.3",
+    "uvicorn>=0.56.0",
 ]
 
 [tool.pytest.ini_options]
