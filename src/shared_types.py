@@ -1,3 +1,5 @@
+import pandas as pd
+
 from typing import NewType
 
 InvalidDataFrame = NewType("ValidatedDataFrame", pd.DataFrame)

@@ -1,14 +1,13 @@
-from pydantic import BaseModel, ConfigDict, Annotated
+from pydantic import BaseModel, ConfigDict, Field
 
-from enum import Enum
+from enum import StrEnum
 
-class PlantSpecies(str, Enum):
+from constants import TARGET_COLUMN_NAME
+
+class PlantSpecies(StrEnum):
     SETOSA = "setosa"
     VERSICOLOR = "versicolor"
     VIRGINICA = "virginica"
-    
-class PlantFeatures(PlantInputFeatures):
-    species: PlantSpecies
 
 class PlantInputFeatures(BaseModel):
     sepal_length: float = Field(ge=4.0, le=8.0, description="Longitud del sépalo en centímetros.")
@@ -17,3 +16,6 @@ class PlantInputFeatures(BaseModel):
     petal_width: float = Field(ge=0.1, le=2.5, description="Ancho del pétalo en centímetros.")
 
     model_config = ConfigDict(frozen=True, strict=True, extra='forbid')
+    
+class Plant(PlantInputFeatures):
+    species: PlantSpecies = Field(alias=TARGET_COLUMN_NAME, strict=False)
